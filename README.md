@@ -1,1 +1,0 @@
-# Minimalist-product-Research-
